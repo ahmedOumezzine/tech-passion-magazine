@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ahmedoumezzine.github.io/tech-passion-magazine/sitemap.xml

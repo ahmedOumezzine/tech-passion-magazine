@@ -1,0 +1,17 @@
+{
+  "base_url": "https://ahmedoumezzine.github.io/tech-passion-magazine/",
+  "editions": [
+    {
+      "id": "001",
+      "title": "Le développeur moderne en 2027",
+      "month": "Février 2027",
+      "date": "2027-02-01",
+      "status": "planned",
+      "description": "Un premier numéro pour explorer les compétences, les outils et les pratiques qui façonnent le développement logiciel. Au programme : .NET, cloud, intelligence artificielle, architecture et data.",
+      "cover": "assets/images/cover-preview.svg",
+      "pdf": "editions/001/TPM-2027-02-N001.pdf",
+      "pages": 12,
+      "toc": ["Couverture", "Sommaire", "Éditorial", "Tech News", "Grand dossier", ".NET & C# Corner", "Cloud & DevOps", "AI & Developer Tools", "Architecture & Data", "Open Source Spotlight", "Developer Tips", "Crédits & contact"]
+    }
+  ]
+}
